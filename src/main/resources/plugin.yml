@@ -1,0 +1,15 @@
+name: ElementalWeapons
+version: '1.0.0'
+main: com.hubx.elementalweapons.ElementalWeaponsPlugin
+api-version: '1.21'
+author: HubX
+description: Four elemental weapons with abilities, passives, and particle animations.
+commands:
+  elemental:
+    description: Elemental Weapons administration and help command.
+    aliases: [ew, eweapon]
+    usage: /elemental <give|help|reload> [player] [wind|water|earth|fire]
+permissions:
+  elementalweapons.admin:
+    description: Allows giving elemental weapons.
+    default: op
